@@ -1,0 +1,9 @@
+{
+  "name": "AI Auto Video Editor V3",
+  "short_name": "AI Video Editor",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1018",
+  "theme_color": "#10131c",
+  "icons": []
+}
